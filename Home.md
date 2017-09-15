@@ -3,8 +3,8 @@ Welcome to the opensource-contribute-study wiki!
 참여자 / 선택한 프로젝트
 ---
 - 한진수 / [phpmyadmin](https://github.com/phpmyadmin/phpmyadmin)
-- 심만섭 / 
-- 박진오 /
+- 심만섭 / [redis](https://github.com/antirez/redis/)
+- 박진오 / [appleseed](https://github.com/appleseedhq/appleseed)
 
 
 회의록
