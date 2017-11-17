@@ -5,7 +5,7 @@ Welcome to the opensource-contribute-study wiki!
 - 한진수 / [phpmyadmin](https://github.com/phpmyadmin/phpmyadmin)
 - 심만섭 / [redis](https://github.com/antirez/redis/)
 - 박진오 / [appleseed](https://github.com/appleseedhq/appleseed)
-- 김종헌 / [hyper](https://github.com/zeit/hyper)
+- 김종헌 / [batavia](https://github.com/pybee/batavia)
 
 회의록
 ----
